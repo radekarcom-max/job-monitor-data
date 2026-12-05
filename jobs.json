@@ -46,8 +46,8 @@
     ],
     "commute_minutes": 50,
     "commute_note": "Výjimka z 30min limitu. Waysur/OSRM uvádí přibližně 50 min autem; jiné plánovače mohou ukázat kratší čas.",
-    "last_checked": "2026-12-02",
-    "verification_note": "28.10.2026: evidence ÚP (č. 33605460754) uvádí plný i zkrácený úvazek a min. 21 hodin, Práce ve škole uvádí 1,0. POZP uvádí původní platnost do 2.9.2026, VolnáMístaUnás datum 23.10.2026 se stejným starým textem. Znovuotevření náboru není prokázáno.\n24.11.2026: Práce ve škole a PráceAZ nadále zobrazují původní nástup 1.9.2026; nový nábor nepotvrzen.\n2026-11-25: Práce ve škole stále uvádí původní nástup 1.9.2026, plný úvazek a 36 780–44 420 Kč; nový nábor nepotvrzen.\n2026-11-27: PráceAZ stále zobrazuje původní nástup 1.9.2026; nové výběrové řízení nepotvrzeno.\n2026-11-29: PráceAZ ref. 33605460754 stále uvádí původní nástup 1.9.2026, 36 780–44 420 Kč; rozpor doba určitá/neurčitá přetrvává.\n2026-11-30: PráceAZ ref. 33605460754 stále uvádí původní nástup 1.9.2026 a plat 36 780–44 420 Kč; nový nábor nepotvrzen.\n2026-12-01: PráceAZ ref. 33605460754: původní nástup 1.9.2026, plat 36 780–44 420 Kč, rozpor doby určité a neurčité trvá.\n2026-12-02: PráceAZ 33605460754: původní nástup 1.9.2026, 36 780–44 420 Kč, rozpor doby určité/neurčité trvá.",
+    "last_checked": "2026-12-05",
+    "verification_note": "28.10.2026: evidence ÚP (č. 33605460754) uvádí plný i zkrácený úvazek a min. 21 hodin, Práce ve škole uvádí 1,0. POZP uvádí původní platnost do 2.9.2026, VolnáMístaUnás datum 23.10.2026 se stejným starým textem. Znovuotevření náboru není prokázáno.\n24.11.2026: Práce ve škole a PráceAZ nadále zobrazují původní nástup 1.9.2026; nový nábor nepotvrzen.\n2026-11-25: Práce ve škole stále uvádí původní nástup 1.9.2026, plný úvazek a 36 780–44 420 Kč; nový nábor nepotvrzen.\n2026-11-27: PráceAZ stále zobrazuje původní nástup 1.9.2026; nové výběrové řízení nepotvrzeno.\n2026-11-29: PráceAZ ref. 33605460754 stále uvádí původní nástup 1.9.2026, 36 780–44 420 Kč; rozpor doba určitá/neurčitá přetrvává.\n2026-11-30: PráceAZ ref. 33605460754 stále uvádí původní nástup 1.9.2026 a plat 36 780–44 420 Kč; nový nábor nepotvrzen.\n2026-12-01: PráceAZ ref. 33605460754: původní nástup 1.9.2026, plat 36 780–44 420 Kč, rozpor doby určité a neurčité trvá.\n2026-12-02: PráceAZ 33605460754: původní nástup 1.9.2026, 36 780–44 420 Kč, rozpor doby určité/neurčité trvá.\n2026-12-05: PráceAZ a Práce ve škole: původní nástup 1.9.2026, plat 36 780–44 420 Kč, rozpory úvazku a smlouvy trvají.",
     "last_reviewed": "2026-11-23",
     "last_review_note": "23.11.2026: Práce ve škole stále uvádí původní inzerát s nástupem 1.9.2026, 1,0 úvazku a platem 36 780–44 420 Kč; nové výběrové řízení nepotvrzeno. https://praceveskole.cz/volna-mista/ucitel-ka-ekonomickych-predmetu-stredni-odborna-skola-obchodu-uziteho-umeni-a-designu-plzen-nerudova-33"
   },
@@ -106,8 +106,8 @@
     ],
     "commute_minutes": 15,
     "commute_note": "15 min autem Horšovský Týn–Domažlice podle OSRM/OpenStreetMap: https://waysur.com/cs/horsovsky-tyn/domazlice",
-    "last_checked": "2026-12-02",
-    "verification_note": "31.10.2026: Pracomat i Inwork označují původní dubnový inzerát jako obsazený/neaktivní. Aktuální detail profilu Flekni neuvádí žádné otevřené místo, ačkoli starší indexovaný výsledek zobrazuje 1. Stav ended ponechán; není potvrzeno obsazení konkrétním člověkem ani nové vypsání. https://www.pracomat.cz/prace/33002780742-hlavni-ucetni ; https://flekni.cz/zamestnavatel/arture-art-nature-sro/\n24.11.2026: PráceAZ označuje ref. 33002780742 za neplatnou; data MPSV aktualizována 24.11.2026.\n2026-11-25: PráceAZ ref. 33002780742 stále neplatná, data MPSV z 24.11.\n2026-11-27: PráceAZ (data 26.11.) označuje původní nabídku za neplatnou.\n2026-11-29: PráceAZ ref. 33002780742 stále neplatná, data MPSV 28.11.2026.\n2026-11-30: PráceAZ ref. 33002780742 stále neplatná, data MPSV 29.11.2026.\n2026-12-01: PráceAZ ref. 33002780742: nabídka neplatná, data MPSV 30.11.2026.\n2026-12-02: PráceAZ 33002780742 výslovně neplatná, data MPSV 2.12.2026.",
+    "last_checked": "2026-12-05",
+    "verification_note": "31.10.2026: Pracomat i Inwork označují původní dubnový inzerát jako obsazený/neaktivní. Aktuální detail profilu Flekni neuvádí žádné otevřené místo, ačkoli starší indexovaný výsledek zobrazuje 1. Stav ended ponechán; není potvrzeno obsazení konkrétním člověkem ani nové vypsání. https://www.pracomat.cz/prace/33002780742-hlavni-ucetni ; https://flekni.cz/zamestnavatel/arture-art-nature-sro/\n24.11.2026: PráceAZ označuje ref. 33002780742 za neplatnou; data MPSV aktualizována 24.11.2026.\n2026-11-25: PráceAZ ref. 33002780742 stále neplatná, data MPSV z 24.11.\n2026-11-27: PráceAZ (data 26.11.) označuje původní nabídku za neplatnou.\n2026-11-29: PráceAZ ref. 33002780742 stále neplatná, data MPSV 28.11.2026.\n2026-11-30: PráceAZ ref. 33002780742 stále neplatná, data MPSV 29.11.2026.\n2026-12-01: PráceAZ ref. 33002780742: nabídka neplatná, data MPSV 30.11.2026.\n2026-12-02: PráceAZ 33002780742 výslovně neplatná, data MPSV 2.12.2026.\n2026-12-05: PráceAZ 33002780742 neplatná, data MPSV 4.12.2026.",
     "last_reviewed": "2026-11-22",
     "last_review_note": "22.11.2026 odpoledne: PráceAZ stále výslovně uvádí 'Nabídka už není platná'. Nový nábor nezjištěn. https://www.praceaz.cz/volne-misto/33002780742",
     "employer_size": "25–49 zaměstnanců podle profilu Flekni (údaj z agregátoru, neověřený přímo u firmy)",
@@ -221,8 +221,8 @@
     ],
     "commute_minutes": 19,
     "commute_note": "Horšovský Týn–Stod přibližně 19 min autem podle veřejného přehledu tras.",
-    "last_checked": "2026-12-02",
-    "verification_note": "Kontrola 27.10.2026: oficiální stránka LT trade stále uvádí finanční účetní; detail zveřejňuje mzdu 45–70 tis. Kč a omezený HO po dohodě. Vedle ní je na kariérní stránce stručnější varianta, totožnost náboru nepotvrzena.\n24.11.2026: Oficiální kariéra uvádí finanční účetní v hlavním seznamu.\n2026-11-25: Oficiální kariéra stále uvádí finanční účetní.\n2026-11-27: Oficiální kariéra stále uvádí finanční účetní.\n2026-11-29: Oficiální kariéra stále uvádí finanční účetní.\n2026-11-30: Oficiální kariérní seznam stále uvádí finanční účetní.\n2026-12-01: Oficiální kariérní seznam stále uvádí finanční účetní.\n2026-12-02: Oficiální kariéra stále uvádí finanční účetní.",
+    "last_checked": "2026-12-05",
+    "verification_note": "Kontrola 27.10.2026: oficiální stránka LT trade stále uvádí finanční účetní; detail zveřejňuje mzdu 45–70 tis. Kč a omezený HO po dohodě. Vedle ní je na kariérní stránce stručnější varianta, totožnost náboru nepotvrzena.\n24.11.2026: Oficiální kariéra uvádí finanční účetní v hlavním seznamu.\n2026-11-25: Oficiální kariéra stále uvádí finanční účetní.\n2026-11-27: Oficiální kariéra stále uvádí finanční účetní.\n2026-11-29: Oficiální kariéra stále uvádí finanční účetní.\n2026-11-30: Oficiální kariérní seznam stále uvádí finanční účetní.\n2026-12-01: Oficiální kariérní seznam stále uvádí finanční účetní.\n2026-12-02: Oficiální kariéra stále uvádí finanční účetní.\n2026-12-05: Oficiální kariérní seznam stále uvádí finanční účetní.",
     "last_reviewed": "2026-11-23",
     "last_review_note": "23.11.2026: oficiální kariérní stránka LT trade nadále uvádí finanční účetní; současně zveřejňuje mzdovou účetní. Podmínky bez prokázané změny. https://www.lttrade.cz/kariera/"
   },
@@ -393,8 +393,8 @@
         "text": "Změna úrovně ověření active → probable: samostatná inzerce JenPráce nyní označena za ukončenou, přesto na oficiálním kariérním webu LT trade zůstává celý text nabídky mzdové účetní. Nejde o doložené obsazení, ale o významný rozpor aktuálnosti. Historická mzda v ukončeném inzerátu 38–45 tis. Kč. https://www.jenprace.cz/nabidka/1nnttc/mzdova-ucetni-13-plat-m-z ; https://www.lttrade.cz/kariera/"
       }
     ],
-    "last_checked": "2026-12-02",
-    "verification_note": "7.11.2026: Samostatný inzerát JenPráce https://www.jenprace.cz/nabidka/1nnttc/mzdova-ucetni-13-plat-m-z uvádí ukončení (historická mzda 38 000–45 000 Kč, plný úvazek, doba neurčitá). Oficiální web https://www.lttrade.cz/kariera/ stále obsahuje totožný text mzdové účetní, ale bez samostatné položky v horním seznamu. Stav probable, nikoli ended; nelze spolehlivě potvrdit, zda zaměstnavatel stále přijímá kandidáty. Historickou mzdu nelze bez potvrzení považovat za aktuální.\n24.11.2026: Mzdová účetní není v hlavním seznamu kariéry; neobsazenost nepotvrzena.\n2026-11-25: Mzdová účetní stále chybí v hlavním seznamu kariéry; neobsazenost nepotvrzena.\n2026-11-27: V hlavním seznamu oficiální kariéry mzdová účetní chybí.\n2026-11-29: V hlavním seznamu kariéry stále chybí.\n2026-11-30: V hlavním oficiálním kariérním seznamu nadále chybí.\n2026-12-01: V oficiálním kariérním seznamu mzdová účetní chybí.\n2026-12-02: V hlavním oficiálním kariérním seznamu chybí; ukončení nepotvrzeno.",
+    "last_checked": "2026-12-05",
+    "verification_note": "7.11.2026: Samostatný inzerát JenPráce https://www.jenprace.cz/nabidka/1nnttc/mzdova-ucetni-13-plat-m-z uvádí ukončení (historická mzda 38 000–45 000 Kč, plný úvazek, doba neurčitá). Oficiální web https://www.lttrade.cz/kariera/ stále obsahuje totožný text mzdové účetní, ale bez samostatné položky v horním seznamu. Stav probable, nikoli ended; nelze spolehlivě potvrdit, zda zaměstnavatel stále přijímá kandidáty. Historickou mzdu nelze bez potvrzení považovat za aktuální.\n24.11.2026: Mzdová účetní není v hlavním seznamu kariéry; neobsazenost nepotvrzena.\n2026-11-25: Mzdová účetní stále chybí v hlavním seznamu kariéry; neobsazenost nepotvrzena.\n2026-11-27: V hlavním seznamu oficiální kariéry mzdová účetní chybí.\n2026-11-29: V hlavním seznamu kariéry stále chybí.\n2026-11-30: V hlavním oficiálním kariérním seznamu nadále chybí.\n2026-12-01: V oficiálním kariérním seznamu mzdová účetní chybí.\n2026-12-02: V hlavním oficiálním kariérním seznamu chybí; ukončení nepotvrzeno.\n2026-12-05: V hlavním oficiálním kariérním seznamu chybí.",
     "last_reviewed": "2026-11-23",
     "last_review_note": "23.11.2026: oficiální stránka LT trade stále obsahuje inzerát mzdové účetní (cca 80 zaměstnanců, PAMICA výhodou). Přímé potvrzení, zda je místo stále neobsazené, chybí. https://www.lttrade.cz/kariera/",
     "sources": [
@@ -905,9 +905,9 @@
         "text": "Nově zařazena do monitoringu (nikoli poprvé zveřejněna zaměstnavatelem). Oficiální web Suiteify potvrzuje Payroll Specialist (AT), plný úvazek, až 100% remote z ČR, flexibilní dobu, němčinu B2 a základní znalost rakouských mezd. Nezávislý Evolc datuje publikaci 2.11.2026. Mzda a délka smlouvy neuvedeny. https://www.suiteify.com/jobs/payroll-specialist-at-m-w-d ; https://jobs.evolc.com/job/hamburger-software-de-payroll-specialist-at-m-w-d-iq4ik"
       }
     ],
-    "last_checked": "2026-11-19",
+    "last_checked": "2026-12-05",
     "last_reviewed": "2026-11-19",
-    "verification_note": "11.11.2026: přímá aktivní kariérní stránka Suiteify a nezávislé indexování Evolc. Umožněna až 100% práce na dálku v ČR; přesný režim případných úvodních schůzek je třeba ověřit. Jde o samostatnou pozici Payroll Specialist, nikoli duplicitu vedoucího rakouských mezd.",
+    "verification_note": "11.11.2026: přímá aktivní kariérní stránka Suiteify a nezávislé indexování Evolc. Umožněna až 100% práce na dálku v ČR; přesný režim případných úvodních schůzek je třeba ověřit. Jde o samostatnou pozici Payroll Specialist, nikoli duplicitu vedoucího rakouských mezd.\n2026-12-05: Oficiální detail dostupný, remote ČR, plný úvazek.",
     "last_review_note": "19.11. odpoledne: oficiální stránka Suiteify Payroll Specialist (AT) nadále dostupná; bez potvrzené změny podmínek. https://www.suiteify.com/jobs/payroll-specialist-at-m-w-d"
   },
   {
@@ -1006,9 +1006,9 @@
         "text": "Nově zařazena do monitoringu; zaměstnavatelský inzerát zveřejněný dnes na Práce za rohem / Jobs.cz: 56–64 tis. Kč, plný úvazek, 100 % remote, pružná doba, ABRA Flexi výhodou, HPP nebo IČO. Oficiální kariérní stránka Účtárna.ai potvrzuje otevřenou pozici senior účetní a možnost full remote. Starší nábor stejné role z května 2026 uváděl 61 tis. Kč; jde o opakované zveřejnění role, nikoli prokázaně stejného pracovního místa. https://www.pracezarohem.cz/dl/jd/PZRG-d19fd99d-dc41-45a6-983b-6554216ee78e ; https://www.uctarna.ai/kariera ; https://cz.linkedin.com/posts/petra-aujesk%C3%A1-3881b7403_ucetnictvi-nabidkaprace-seniorucetni-activity-7462830015261540352-iC6a"
       }
     ],
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-05",
     "last_reviewed": "2026-11-23",
-    "verification_note": "14.11.2026: přímý zaměstnavatelský inzerát Práce za rohem a oficiální kariérní web Účtárna.ai uvádějí senior účetní; Jobs.cz je zrcadlo stejné skupiny Alma Career, ne nezávislý zdroj. 100% remote je explicitní, i když oficiální obecná stránka uvádí full remote po dohodě. Mzda 56–64 tis. a HPP/IČO z přímého inzerátu. Starší květnový LinkedIn post HR partnerky dokládá opakovaný nábor role, ne identitu pozice.\n24.11.2026: Oficiální kariéra a Práce za rohem potvrzují seniorní pozici, 56–64 tis. Kč, full remote.\n2026-11-25: Oficiální kariéra uvádí senior účetní a možnost full remote.\n2026-11-27: Oficiální kariéra uvádí senior účetní a mzdovou účetní, full remote po dohodě.\n2026-11-29: Oficiální kariéra stále uvádí senior účetní a možnost full remote po dohodě.\n2026-11-30: Oficiální kariéra stále uvádí senior účetní a mzdovou účetní; Práca za rohom uvádí rozšiřování týmu pro rok 2027 a 56–64 tis. Kč.\n2026-12-01: Oficiální kariéra stále uvádí senior účetní a možnost full remote po dohodě.\n2026-12-02: Oficiální kariéra uvádí senior účetní; Práce za rohem potvrzuje 56–64 tis. Kč a 100% HO.",
+    "verification_note": "14.11.2026: přímý zaměstnavatelský inzerát Práce za rohem a oficiální kariérní web Účtárna.ai uvádějí senior účetní; Jobs.cz je zrcadlo stejné skupiny Alma Career, ne nezávislý zdroj. 100% remote je explicitní, i když oficiální obecná stránka uvádí full remote po dohodě. Mzda 56–64 tis. a HPP/IČO z přímého inzerátu. Starší květnový LinkedIn post HR partnerky dokládá opakovaný nábor role, ne identitu pozice.\n24.11.2026: Oficiální kariéra a Práce za rohem potvrzují seniorní pozici, 56–64 tis. Kč, full remote.\n2026-11-25: Oficiální kariéra uvádí senior účetní a možnost full remote.\n2026-11-27: Oficiální kariéra uvádí senior účetní a mzdovou účetní, full remote po dohodě.\n2026-11-29: Oficiální kariéra stále uvádí senior účetní a možnost full remote po dohodě.\n2026-11-30: Oficiální kariéra stále uvádí senior účetní a mzdovou účetní; Práca za rohom uvádí rozšiřování týmu pro rok 2027 a 56–64 tis. Kč.\n2026-12-01: Oficiální kariéra stále uvádí senior účetní a možnost full remote po dohodě.\n2026-12-02: Oficiální kariéra uvádí senior účetní; Práce za rohem potvrzuje 56–64 tis. Kč a 100% HO.\n2026-12-05: Oficiální kariéra a Jobs.cz potvrzují nábor, 56–64 tis. Kč.",
     "last_review_note": "23.11.2026: oficiální kariéra Účtárna.ai nadále uvádí senior účetní a možnost plně vzdálené práce po dohodě. Bez doložené změny. https://www.uctarna.ai/kariera"
   },
   {
@@ -1056,9 +1056,9 @@
         "text": "Nově zařazeno do monitoringu (nikoli nutně poprvé zveřejněno). Zaměstnavatelský profil StartupJobs a detail nabídky potvrzují otevřenou pozici účetní pro SVJ, 30–40 h/týden, IČO, 100% remote a flexibilní rozvržení; mzda není uvedena. Aktualizace inzerátu 09.11.2026. Firemní web Bytové konto potvrzuje existenci firmy a produktu. Starší podobná role 26–44 tis. Kč není důkaz mzdy nové pozice. https://www.startupjobs.cz/nabidka/109167/ucetni-pro-spravu-svj-a-bytovych-domu-ico-remote ; https://www.startupjobs.cz/startup/beit ; https://www.bytovekonto.cz/"
       }
     ],
-    "last_checked": "2026-11-25",
+    "last_checked": "2026-12-05",
     "last_reviewed": "2026-11-19",
-    "verification_note": "15.11.2026: aktivní nabídka zveřejněná přímo přes firemní profil BeiT na StartupJobs (zaměstnavatelem spravovaný inzerát), shodná na profilu zaměstnavatele; firemní web Bytové konto potvrzuje firmu, nikoli nezávisle samotný nábor. Externí agregátor se starší podobnou rolí není nezávislé potvrzení nynějšího místa.\n2026-11-25: StartupJobs uvádí aktualizaci 9.11., 100% remote na IČO, 30–40 h.",
+    "verification_note": "15.11.2026: aktivní nabídka zveřejněná přímo přes firemní profil BeiT na StartupJobs (zaměstnavatelem spravovaný inzerát), shodná na profilu zaměstnavatele; firemní web Bytové konto potvrzuje firmu, nikoli nezávisle samotný nábor. Externí agregátor se starší podobnou rolí není nezávislé potvrzení nynějšího místa.\n2026-11-25: StartupJobs uvádí aktualizaci 9.11., 100% remote na IČO, 30–40 h.\n2026-12-05: StartupJobs potvrzuje 30–40 h týdně, IČO, 100% remote.",
     "last_review_note": "19.11. odpoledne: StartupJobs stále uvádí BeiT účetní SVJ, IČO 30–40 h týdně, 100% remote, aktualizace 9.11.; odměna neuvedena. Beze změny. https://www.startupjobs.cz/nabidka/109167/ucetni-pro-spravu-svj-a-bytovych-domu-ico-remote"
   },
   {
@@ -1108,10 +1108,10 @@
         "text": "Nově objevena a zařazena do monitoringu (nikoli prokazatelně poprvé vypsána). Oficiální kariérní web Alcadrain potvrzuje otevřenou účetní pozici a 100% home office, plný úvazek, 2 roky praxe, mzdu neuvedenou. Inzerát má rozpor 'externí spolupráce' vs 'pracovní poměr na dobu neurčitou'; nejde o potvrzenou změnu, nýbrž nejasnost k ověření. Starší BeBee kopie naznačuje zveřejnění nejpozději v říjnu 2026. https://www.kariera.alcadrain.cz/volne-pozice/ucetni-pro-externi-spolupraci ; https://www.volnamista.cz/nabidka-prace/ucetni-pro-externi-spolupraci/211039326"
       }
     ],
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-12-05",
     "last_reviewed": "2026-11-20",
     "last_review_note": "20.11.2026 odpoledne: oficiální seznam Alcadrain stále obsahuje Účetní pro externí spolupráci; pracovní režim konkrétní pozice se nezměnil dle dostupných informací. https://www.kariera.alcadrain.cz/",
-    "verification_note": "Oficiální kariérní web firmy (přímý primární zdroj) nabízí místo v seznamu i detailu. Sekundární VolnáMísta a Indeed zrcadlí stejný text, nejde o zcela nezávislé potvrzení podmínek. 100% HO explicitně, smluvní režim nejasný."
+    "verification_note": "Oficiální kariérní web firmy (přímý primární zdroj) nabízí místo v seznamu i detailu. Sekundární VolnáMísta a Indeed zrcadlí stejný text, nejde o zcela nezávislé potvrzení podmínek. 100% HO explicitně, smluvní režim nejasný.\n2026-12-05: Oficiální detail dostupný, 100% HO, plný úvazek, doba neurčitá."
   },
   {
     "id": "top-tank-domazlice-ucetni-20261124",
@@ -1138,8 +1138,8 @@
     "why": "Krátký dojezd a možnost kratšího úvazku; ověřit konkrétní hodiny, adresu a HO.",
     "commute_minutes": 15,
     "commute_note": "Waysur/OSRM 15 min po silnici 193 do náměstí Míru, https://waysur.com/cs/horsovsky-tyn/domazlice ; přesná kancelář na Dubině a dopravní zdržení neověřeny.",
-    "last_checked": "2026-12-02",
-    "verification_note": "Přímý inzerát dostupný 25.11., zveřejnění včera (24.11. odvozeno), souběžně Práce za rohem a Sedne (přebíraná inzerce).\n2026-11-27: Přímý inzerát dostupný, 35–41 tis. Kč, možnost kratšího úvazku.\n2026-11-29: Přímý inzerát Práce.cz dostupný, 35–41 tis. Kč, možnost kratšího úvazku.\n2026-11-30: Přímý inzerát Práce.cz dostupný, 35–41 tis. Kč, Helios Orange.\n2026-12-02: Prace.cz přímý inzerát dostupný, 35–41 tis. Kč, Helios Orange výhodou.",
+    "last_checked": "2026-12-05",
+    "verification_note": "Přímý inzerát dostupný 25.11., zveřejnění včera (24.11. odvozeno), souběžně Práce za rohem a Sedne (přebíraná inzerce).\n2026-11-27: Přímý inzerát dostupný, 35–41 tis. Kč, možnost kratšího úvazku.\n2026-11-29: Přímý inzerát Práce.cz dostupný, 35–41 tis. Kč, možnost kratšího úvazku.\n2026-11-30: Přímý inzerát Práce.cz dostupný, 35–41 tis. Kč, Helios Orange.\n2026-12-02: Prace.cz přímý inzerát dostupný, 35–41 tis. Kč, Helios Orange výhodou.\n2026-12-05: Přímý inzerát Práce.cz dostupný, 35–41 tis. Kč, plný úvazek.",
     "history": [
       {
         "date": "2026-11-25",
@@ -1172,8 +1172,8 @@
     "why": "Vhodný přivýdělek, nikoli náhrada úvazku 20–35 hodin týdně.",
     "commute_minutes": 0,
     "commute_note": "plně remote – pravidelný dojezd se nevyžaduje",
-    "last_checked": "2026-12-02",
-    "verification_note": "https://www.exceljobs.cz/nabidka/1503-mzdova-ucetni-externi-100-home-office/ ; https://cz.indeed.com/q-z-domova-%C3%9A%C4%8Detn%C3%AD-nab%C3%ADdky-pr%C3%A1ce.html\n2026-11-30: Indeed a Inwork nadále zobrazují 300–350 Kč/h, 4–5 h týdně, 100% HO; bez změny.\n2026-12-01: ExcelJobs a Indeed potvrzují 300–350 Kč/h, plně remote, 4–5 h týdně.\n2026-12-02: Indeed 2.12.2026 potvrzuje 300–350 Kč/h, 4–5 h týdně a práci na dálku.",
+    "last_checked": "2026-12-05",
+    "verification_note": "https://www.exceljobs.cz/nabidka/1503-mzdova-ucetni-externi-100-home-office/ ; https://cz.indeed.com/q-z-domova-%C3%9A%C4%8Detn%C3%AD-nab%C3%ADdky-pr%C3%A1ce.html\n2026-11-30: Indeed a Inwork nadále zobrazují 300–350 Kč/h, 4–5 h týdně, 100% HO; bez změny.\n2026-12-01: ExcelJobs a Indeed potvrzují 300–350 Kč/h, plně remote, 4–5 h týdně.\n2026-12-02: Indeed 2.12.2026 potvrzuje 300–350 Kč/h, 4–5 h týdně a práci na dálku.\n2026-12-05: Inwork potvrzuje 300–350 Kč/h, cca 20 h měsíčně, 100% HO, leden 2027.",
     "history": [
       {
         "date": "2026-11-28",
@@ -1182,6 +1182,40 @@
       {
         "date": "2026-11-29",
         "text": "Doplněno Indeed: 4–5 hodin týdně; záznam přidán do databáze."
+      }
+    ]
+  },
+  {
+    "id": "sunfire-ucetni-remote-20261116",
+    "title": "Administrativní pracovník/pracovnice se znalostí účetnictví – 100 % Home Office (HPP)",
+    "company": "SunFire Consulting s.r.o.",
+    "location": "Celá ČR – remote (sídlo Praha-Vinohrady)",
+    "category": "Účetnictví",
+    "status": "probable",
+    "changed": true,
+    "fit": 82,
+    "published": "2026-11-16",
+    "updated": "2026-12-05",
+    "salary": "38 000–45 000 Kč hrubého měsíčně",
+    "workload": "Plný úvazek; počet hodin neuveden",
+    "parttime": false,
+    "homeoffice": true,
+    "homeText": "100% home office",
+    "flexible": "Neuvedeno",
+    "contract": "HPP nebo IČO dle strukturovaných údajů; doba neurčitá dle kopie TXO",
+    "software": "ABRA, znalost výhodou",
+    "deadline": "Neuvedena",
+    "source_url": "https://www.pracezarohem.cz/dl/jd/PZRG-210243d3-fbe1-4cbd-af9d-24f3abca74de",
+    "summary": "Administrativa vedení, fakturace, platby, DPH, KH, SH, mzdy menšího počtu zaměstnanců a postupné převzetí účetnictví více českých s.r.o. Zaškolení a spolupráce s externí auditorskou společností, notebook. SŠ/VŠ ideálně ekonomická, praxe 2–3 roky, podvojné účetnictví, DPH a mzdy podmínkou, komunikativní AJ nebo NJ (překladač povolen). Nástup 15.1.2027. Počet zaměstnanců a týmu nezjištěn.",
+    "why": "Plně vzdálená účetní agenda s mzdami; nevýhodou plný úvazek a nepotvrzená pružnost.",
+    "commute_minutes": 0,
+    "commute_note": "plně remote – pravidelný dojezd se nevyžaduje dle textu inzerátu",
+    "last_checked": "2026-12-05",
+    "verification_note": "Jobs.cz uvádí 30.11., TXO a 123pracovat první zachycení 16.11.2026; přesný den poslední aktualizace neověřen. Práce za rohem a Jobs.cz jsou stejná skupina; Jooble a TXO přebírají inzerát, nezávislé potvrzení zaměstnavatele chybí. https://cz.jooble.org/jdp/-7485072721229165679 ; https://jobs.txo.world/cz/jobs/administrativni-pracovnikpracovnice-se-znalosti-ucetnictvi-100-home-office-hpp-sunfire-consul",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "text": "Nově zachyceno v databázi, první dohledaná inzerce 16.11.2026; 100% HO, 38–45 tis. Kč, plný úvazek."
       }
     ]
   }
