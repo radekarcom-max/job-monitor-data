@@ -1260,5 +1260,39 @@
         "text": "Nově zachycena aktivní nabídka na oficiálním webu; 100% remote, plný úvazek, mzda neuvedena."
       }
     ]
+  },
+  {
+    "id": "niehoff-meclov-35136077783",
+    "title": "Hlavní účetní",
+    "company": "Niehoff Nábytek k.s.",
+    "location": "Meclov",
+    "category": "Účetnictví",
+    "status": "active",
+    "changed": true,
+    "fit": 79,
+    "published": "2026-12-08",
+    "updated": "2026-12-09",
+    "salary": "od 55 000 Kč hrubého měsíčně, dle kvalifikace dohodou",
+    "workload": "40 hodin týdně, jednosměnný provoz",
+    "parttime": false,
+    "homeoffice": false,
+    "homeText": "Neuveden, neověřen",
+    "flexible": "Neuvedeno",
+    "contract": "HPP na dobu určitou 1.1.2027–31.12.2028",
+    "software": "SAP výhodou; MS Office požadován",
+    "deadline": "Nepotvrzena; FajnFlek uvádí 9.1.2027, po plánovaném nástupu",
+    "source_url": "https://www.prace.cz/nabidka/831f94e2-5e1d-428e-aee3-2edc79ea9e2f/",
+    "summary": "Účetní agenda, DPH, DPPO, reporting, závěrky, statistika a spolupráce při auditech. Ekonomické SŠ/VŠ, podvojné účetnictví a daně; němčina, SAP a dva roky praxe výhodou. Prémie, stravování, doprava, docházková odměna, pět týdnů dovolené. Menší kolektiv, přesný počet a daňový poradce neuvedeny. Kontakt Danuše Hladová, 379414123, danuse.hladova@niehoff-group.eu.",
+    "why": "Výborná lokalita a mzda, ale plný úvazek a nepotvrzená flexibilita.",
+    "commute_minutes": 5,
+    "commute_note": "Orientační silniční trasa mezi centry 6 km / 5 min podle Dobrá cesta a Nemogram; bez živých dopravních dat, přesná adresa pracoviště neověřena. https://nemogram.cz/dojizdka/horsovsky-tyn",
+    "last_checked": "2026-12-10",
+    "verification_note": "Přímý inzerát zaměstnavatele na Prace.cz a záznam ÚP 35136077783 převzatý PráceAZ a PraceDomazlice; první zveřejnění 8.12. dle LovecPrace, změna 9.12. dle evidence. https://www.pracedomazlice.cz/volne-misto-35136077783 ; https://lovecprace.cz/nabidka-prace/25030-hlavni-ucetni",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "Nově zachyceno, ověřeno na Prace.cz a v převzaté evidenci ÚP 35136077783. Mzda od 55 tis., 40 h týdně, nástup 1.1.2027."
+      }
+    ]
   }
 ]
