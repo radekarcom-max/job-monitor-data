@@ -46,8 +46,8 @@
     ],
     "commute_minutes": 50,
     "commute_note": "Výjimka z 30min limitu. Waysur/OSRM uvádí přibližně 50 min autem; jiné plánovače mohou ukázat kratší čas.",
-    "last_checked": "2026-12-09",
-    "verification_note": "PráceAZ stále zobrazuje původní nástup a rozpornou dobu smlouvy; nový nábor nepotvrzen. https://www.praceaz.cz/volne-misto/33605460754",
+    "last_checked": "2026-12-10",
+    "verification_note": "Práce ve škole stále uvádí 1,0 a nástup 1.9.2026; Volnamistaunas uvádí i zkrácený a 21 h, nový nábor nepotvrzen. https://volnamistaunas.cz/volne-misto/ucitelka-ekonomickych-predmetu/33605460754",
     "last_reviewed": "2026-11-23",
     "last_review_note": "23.11.2026: Práce ve škole stále uvádí původní inzerát s nástupem 1.9.2026, 1,0 úvazku a platem 36 780–44 420 Kč; nové výběrové řízení nepotvrzeno. https://praceveskole.cz/volna-mista/ucitel-ka-ekonomickych-predmetu-stredni-odborna-skola-obchodu-uziteho-umeni-a-designu-plzen-nerudova-33"
   },
@@ -106,8 +106,8 @@
     ],
     "commute_minutes": 15,
     "commute_note": "15 min autem Horšovský Týn–Domažlice podle OSRM/OpenStreetMap: https://waysur.com/cs/horsovsky-tyn/domazlice",
-    "last_checked": "2026-12-09",
-    "verification_note": "PráceAZ 8.12.2026 data MPSV: nabídka neplatná; kontrola 9.12. https://www.praceaz.cz/volne-misto/33002780742",
+    "last_checked": "2026-12-10",
+    "verification_note": "PráceAZ ref. 33002780742 výslovně neplatná, data MPSV 9.12.2026. https://www.praceaz.cz/volne-misto/33002780742",
     "last_reviewed": "2026-11-22",
     "last_review_note": "22.11.2026 odpoledne: PráceAZ stále výslovně uvádí 'Nabídka už není platná'. Nový nábor nezjištěn. https://www.praceaz.cz/volne-misto/33002780742",
     "employer_size": "25–49 zaměstnanců podle profilu Flekni (údaj z agregátoru, neověřený přímo u firmy)",
@@ -221,7 +221,7 @@
     ],
     "commute_minutes": 19,
     "commute_note": "Horšovský Týn–Stod přibližně 19 min autem podle veřejného přehledu tras.",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "verification_note": "Oficiální kariéra stále uvádí finanční účetní. https://www.lttrade.cz/kariera/",
     "last_reviewed": "2026-11-23",
     "last_review_note": "23.11.2026: oficiální kariérní stránka LT trade nadále uvádí finanční účetní; současně zveřejňuje mzdovou účetní. Podmínky bez prokázané změny. https://www.lttrade.cz/kariera/"
@@ -393,8 +393,8 @@
         "text": "Změna úrovně ověření active → probable: samostatná inzerce JenPráce nyní označena za ukončenou, přesto na oficiálním kariérním webu LT trade zůstává celý text nabídky mzdové účetní. Nejde o doložené obsazení, ale o významný rozpor aktuálnosti. Historická mzda v ukončeném inzerátu 38–45 tis. Kč. https://www.jenprace.cz/nabidka/1nnttc/mzdova-ucetni-13-plat-m-z ; https://www.lttrade.cz/kariera/"
       }
     ],
-    "last_checked": "2026-12-09",
-    "verification_note": "Samostatná mzdová účetní v aktuálním seznamu oficiální kariéry chybí; ukončení nepotvrzeno. https://www.lttrade.cz/kariera/",
+    "last_checked": "2026-12-10",
+    "verification_note": "Samostatná mzdová účetní stále není v oficiálním seznamu. https://www.lttrade.cz/kariera/",
     "last_reviewed": "2026-11-23",
     "last_review_note": "23.11.2026: oficiální stránka LT trade stále obsahuje inzerát mzdové účetní (cca 80 zaměstnanců, PAMICA výhodou). Přímé potvrzení, zda je místo stále neobsazené, chybí. https://www.lttrade.cz/kariera/",
     "sources": [
@@ -1014,9 +1014,9 @@
         "text": "Nově zařazena do monitoringu; zaměstnavatelský inzerát zveřejněný dnes na Práce za rohem / Jobs.cz: 56–64 tis. Kč, plný úvazek, 100 % remote, pružná doba, ABRA Flexi výhodou, HPP nebo IČO. Oficiální kariérní stránka Účtárna.ai potvrzuje otevřenou pozici senior účetní a možnost full remote. Starší nábor stejné role z května 2026 uváděl 61 tis. Kč; jde o opakované zveřejnění role, nikoli prokázaně stejného pracovního místa. https://www.pracezarohem.cz/dl/jd/PZRG-d19fd99d-dc41-45a6-983b-6554216ee78e ; https://www.uctarna.ai/kariera ; https://cz.linkedin.com/posts/petra-aujesk%C3%A1-3881b7403_ucetnictvi-nabidkaprace-seniorucetni-activity-7462830015261540352-iC6a"
       }
     ],
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_reviewed": "2026-11-23",
-    "verification_note": "Oficiální kariéra uvádí senior účetní a možnost full remote po dohodě. https://www.uctarna.ai/kariera",
+    "verification_note": "Oficiální kariéra uvádí senior účetní, full remote po dohodě a flexibilní dobu. https://www.uctarna.ai/kariera",
     "last_review_note": "23.11.2026: oficiální kariéra Účtárna.ai nadále uvádí senior účetní a možnost plně vzdálené práce po dohodě. Bez doložené změny. https://www.uctarna.ai/kariera"
   },
   {
@@ -1146,8 +1146,8 @@
     "why": "Krátký dojezd a možnost kratšího úvazku; ověřit konkrétní hodiny, adresu a HO.",
     "commute_minutes": 15,
     "commute_note": "Waysur/OSRM 15 min po silnici 193 do náměstí Míru, https://waysur.com/cs/horsovsky-tyn/domazlice ; přesná kancelář na Dubině a dopravní zdržení neověřeny.",
-    "last_checked": "2026-12-09",
-    "verification_note": "Přímý inzerát stále dostupný, 35–41 tis. Kč, základní parametry plný úvazek. https://www.prace.cz/nabidka/3deb7213-5a04-4e29-ac61-e4881c8d08a8/",
+    "last_checked": "2026-12-10",
+    "verification_note": "Přímý inzerát stále uvádí 35–41 tis. Kč a plný úvazek. https://www.prace.cz/nabidka/3deb7213-5a04-4e29-ac61-e4881c8d08a8/",
     "history": [
       {
         "date": "2026-11-25",
@@ -1180,8 +1180,8 @@
     "why": "Vhodný přivýdělek, nikoli náhrada úvazku 20–35 hodin týdně.",
     "commute_minutes": 0,
     "commute_note": "plně remote – pravidelný dojezd se nevyžaduje",
-    "last_checked": "2026-12-09",
-    "verification_note": "Indeed 9.12. potvrzuje 300–350 Kč/h a 4–5 h týdně; Fajn-brigády potvrzuje nástup leden 2027. https://www.fajn-brigady.cz/prace/cela-cr/6626734-externi-mzdova-y-ucetni-100-home-office/",
+    "last_checked": "2026-12-10",
+    "verification_note": "Indeed 10.12. a Inwork potvrzují 300–350 Kč/h, 20 h měsíčně, plně remote, leden 2027 dle textu. https://www.inwork.cz/prace/cela-cr/cela-cr/cela-cr/6626734-externi-mzdova-y-ucetni-100-home-office/",
     "history": [
       {
         "date": "2026-11-28",
