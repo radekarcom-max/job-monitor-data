@@ -46,8 +46,8 @@
     ],
     "commute_minutes": 50,
     "commute_note": "Výjimka z 30min limitu. Waysur/OSRM uvádí přibližně 50 min autem; jiné plánovače mohou ukázat kratší čas.",
-    "last_checked": "2026-12-10",
-    "verification_note": "Práce ve škole stále uvádí 1,0 a nástup 1.9.2026; Volnamistaunas uvádí i zkrácený a 21 h, nový nábor nepotvrzen. https://volnamistaunas.cz/volne-misto/ucitelka-ekonomickych-predmetu/33605460754",
+    "last_checked": "2026-12-11",
+    "verification_note": "11.12.: dostupné historické kopie, Kurzy uvádí poslední změnu 24.8. a poslední evidenci 26.8.; POZP konec 2.9.; školský portál 1,0. Aktuální nábor nepotvrzen. https://prace.kurzy.cz/urad-prace/nabidka-prace/ucitele-vseobecne-vzdelavacich-predmetu-strednich-skolach-ucitel-ekonomickych-predmetu-plzen-7d30aa312.html",
     "last_reviewed": "2026-11-23",
     "last_review_note": "23.11.2026: Práce ve škole stále uvádí původní inzerát s nástupem 1.9.2026, 1,0 úvazku a platem 36 780–44 420 Kč; nové výběrové řízení nepotvrzeno. https://praceveskole.cz/volna-mista/ucitel-ka-ekonomickych-predmetu-stredni-odborna-skola-obchodu-uziteho-umeni-a-designu-plzen-nerudova-33"
   },
@@ -309,8 +309,8 @@
     ],
     "commute_minutes": 15,
     "commute_note": "Horšovský Týn–Staňkov přibližně 15 min autem (Waysur/OSRM).",
-    "last_checked": "2026-12-08",
-    "verification_note": "Pracomat uvádí inzerát hlavní účetní ve Staňkově, bez potvrzení zaměstnavatele.\n2026-12-06: Regionální přehled dat MPSV z 5.12. stále uvádí 73 823 Kč. https://www.pracedomazlice.cz/volna-mista?k=1\n2026-12-08: Kurzy.cz stále uvádí 73 823 Kč, původní datum 27.5.2026.",
+    "last_checked": "2026-12-11",
+    "verification_note": "11.12.: historický záznam agregátoru vložen 15.11., nástup 27.5.2026, 73 823 Kč, plný úvazek; aktuální nábor nezávisle nepotvrzen. https://volnamistaunas.cz/volne-misto/hlavni-ucetni/31374440772",
     "last_reviewed": "2026-11-19",
     "last_review_note": "19.11. odpoledne: přímý záznam Práce za rohem pro ÚP ID 31374440772 nadále uvádí 'Pořád hledají', 73 823 Kč a plný úvazek. Jde o stejné staré ID, nikoli prokázané nové vypsání. https://www.pracezarohem.cz/dl/jd/UP-31374440772"
   },
@@ -1180,8 +1180,8 @@
     "why": "Vhodný přivýdělek, nikoli náhrada úvazku 20–35 hodin týdně.",
     "commute_minutes": 0,
     "commute_note": "plně remote – pravidelný dojezd se nevyžaduje",
-    "last_checked": "2026-12-10",
-    "verification_note": "Indeed 10.12. a Inwork potvrzují 300–350 Kč/h, 20 h měsíčně, plně remote, leden 2027 dle textu. https://www.inwork.cz/prace/cela-cr/cela-cr/cela-cr/6626734-externi-mzdova-y-ucetni-100-home-office/",
+    "last_checked": "2026-12-11",
+    "verification_note": "11.12.: Indeed a Inwork potvrzují dosavadní rozsah a odměnu, text nástup leden 2027; strukturované datum Inwork 2007 je zjevně rozporné. https://www.inwork.cz/prace/cela-cr/cela-cr/cela-cr/6626734-externi-mzdova-y-ucetni-100-home-office/",
     "history": [
       {
         "date": "2026-11-28",
@@ -1286,8 +1286,8 @@
     "why": "Výborná lokalita a mzda, ale plný úvazek a nepotvrzená flexibilita.",
     "commute_minutes": 5,
     "commute_note": "Orientační silniční trasa mezi centry 6 km / 5 min podle Dobrá cesta a Nemogram; bez živých dopravních dat, přesná adresa pracoviště neověřena. https://nemogram.cz/dojizdka/horsovsky-tyn",
-    "last_checked": "2026-12-10",
-    "verification_note": "Přímý inzerát zaměstnavatele na Prace.cz a záznam ÚP 35136077783 převzatý PráceAZ a PraceDomazlice; první zveřejnění 8.12. dle LovecPrace, změna 9.12. dle evidence. https://www.pracedomazlice.cz/volne-misto-35136077783 ; https://lovecprace.cz/nabidka-prace/25030-hlavni-ucetni",
+    "last_checked": "2026-12-11",
+    "verification_note": "11.12.: Kurzy, evidence ÚP 35136077783, poslední změna 9.12., naposled uvedena 10.12.; mzda od 55 000 Kč, plný úvazek beze změny. https://prace.kurzy.cz/urad-prace/nabidka-prace/hlavni-ucetni-hlavni-ucetni-meclov-82e45ffd7.html",
     "history": [
       {
         "date": "2026-12-10",
