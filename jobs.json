@@ -46,8 +46,8 @@
     ],
     "commute_minutes": 50,
     "commute_note": "Výjimka z 30min limitu. Waysur/OSRM uvádí přibližně 50 min autem; jiné plánovače mohou ukázat kratší čas.",
-    "last_checked": "2026-12-15",
-    "verification_note": "11.12.: dostupné historické kopie, Kurzy uvádí poslední změnu 24.8. a poslední evidenci 26.8.; POZP konec 2.9.; školský portál 1,0. Aktuální nábor nepotvrzen. https://prace.kurzy.cz/urad-prace/nabidka-prace/ucitele-vseobecne-vzdelavacich-predmetu-strednich-skolach-ucitel-ekonomickych-predmetu-plzen-7d30aa312.html\n2026-12-12: PráceAZ původní zářijový nástup; POZP konec 2.9., Kurzy poslední evidence 26.8.; nový nábor nepotvrzen. https://www.praceaz.cz/volne-misto/33605460754\n2026-12-13: PráceAZ 13.12.: původní nástup srpen/září, rozporná doba smlouvy, nový nábor nepotvrzen. https://www.praceaz.cz/volne-misto/33605460754\nPráceAZ 14.12.: původní nástup 1.9.2026, 36780–44420 Kč, rozporná doba smlouvy; nový nábor nepotvrzen. https://www.praceaz.cz/volne-misto/33605460754\n15.12.2026: Práce ve škole uvádí 1,0 a nástup 1.9.2026; POZP původní konec 2.9.2026. Nový nábor nepotvrzen. https://pozp.cz/public/urad-prace-plzen/plzen/ucitel-ka-ekonomickych-predmetu",
+    "last_checked": "2026-12-16",
+    "verification_note": "11.12.: dostupné historické kopie, Kurzy uvádí poslední změnu 24.8. a poslední evidenci 26.8.; POZP konec 2.9.; školský portál 1,0. Aktuální nábor nepotvrzen. https://prace.kurzy.cz/urad-prace/nabidka-prace/ucitele-vseobecne-vzdelavacich-predmetu-strednich-skolach-ucitel-ekonomickych-predmetu-plzen-7d30aa312.html\n2026-12-12: PráceAZ původní zářijový nástup; POZP konec 2.9., Kurzy poslední evidence 26.8.; nový nábor nepotvrzen. https://www.praceaz.cz/volne-misto/33605460754\n2026-12-13: PráceAZ 13.12.: původní nástup srpen/září, rozporná doba smlouvy, nový nábor nepotvrzen. https://www.praceaz.cz/volne-misto/33605460754\nPráceAZ 14.12.: původní nástup 1.9.2026, 36780–44420 Kč, rozporná doba smlouvy; nový nábor nepotvrzen. https://www.praceaz.cz/volne-misto/33605460754\n15.12.2026: Práce ve škole uvádí 1,0 a nástup 1.9.2026; POZP původní konec 2.9.2026. Nový nábor nepotvrzen. https://pozp.cz/public/urad-prace-plzen/plzen/ucitel-ka-ekonomickych-predmetu\n2026-12-16: Školský portál stále uvádí původní nástup 1.9.2026 a plný úvazek; nová indexace opakuje srpnový text. https://www.prace-finance.cz/inzerat-26fcb6",
     "last_reviewed": "2026-11-23",
     "last_review_note": "23.11.2026: Práce ve škole stále uvádí původní inzerát s nástupem 1.9.2026, 1,0 úvazku a platem 36 780–44 420 Kč; nové výběrové řízení nepotvrzeno. https://praceveskole.cz/volna-mista/ucitel-ka-ekonomickych-predmetu-stredni-odborna-skola-obchodu-uziteho-umeni-a-designu-plzen-nerudova-33"
   },
@@ -269,8 +269,8 @@
     ],
     "commute_minutes": 15,
     "commute_note": "15 min autem Horšovský Týn–Domažlice podle OSRM/OpenStreetMap: https://waysur.com/cs/horsovsky-tyn/domazlice",
-    "last_checked": "2026-11-29",
-    "verification_note": "1.11.2026: přímý indexovaný kariérní seznam UOL uvádí Mzdový/á účetní Domažlice 31 500–45 000 Kč; nezávisle také Indeed. Otevření kariérního webu v přímém náhledu dočasně vracelo 502, proto je stav active založen na dostupném seznamu a souběžné inzerci, nikoli osobním potvrzení. HO nepotvrzen.\n2026-11-25: Indeed 25.11. uvádí 31 500–45 000 Kč, plný úvazek.\n2026-11-29: Indeed 28.11. stále uvádí mzdovou účetní Domažlice.",
+    "last_checked": "2026-12-16",
+    "verification_note": "1.11.2026: přímý indexovaný kariérní seznam UOL uvádí Mzdový/á účetní Domažlice 31 500–45 000 Kč; nezávisle také Indeed. Otevření kariérního webu v přímém náhledu dočasně vracelo 502, proto je stav active založen na dostupném seznamu a souběžné inzerci, nikoli osobním potvrzení. HO nepotvrzen.\n2026-11-25: Indeed 25.11. uvádí 31 500–45 000 Kč, plný úvazek.\n2026-11-29: Indeed 28.11. stále uvádí mzdovou účetní Domažlice.\n2026-12-16: Indeed kopie z 28.11.2026 potvrzuje 31500–45000 Kč a plný úvazek; dnešní aktivita nepotvrzena.",
     "last_reviewed": "2026-11-19",
     "last_review_note": "19.11. odpoledne: Indeed stále zobrazuje firemní inzerát mzdové účetní UOL Domažlice, 31 500–45 000 Kč, plný úvazek. Přímé potvrzení na kariérním webu je nadále omezeno jeho dostupností; žádná změna podmínek potvrzena. https://cz.indeed.com/Home-Office-Mzdova-Ucetni-jobs"
   },
@@ -1146,8 +1146,8 @@
     "why": "Krátký dojezd a možnost kratšího úvazku; ověřit konkrétní hodiny, adresu a HO.",
     "commute_minutes": 15,
     "commute_note": "Waysur/OSRM 15 min po silnici 193 do náměstí Míru, https://waysur.com/cs/horsovsky-tyn/domazlice ; přesná kancelář na Dubině a dopravní zdržení neověřeny.",
-    "last_checked": "2026-12-13",
-    "verification_note": "Přímý inzerát stále uvádí 35–41 tis. Kč a plný úvazek. https://www.prace.cz/nabidka/3deb7213-5a04-4e29-ac61-e4881c8d08a8/\n2026-12-13: Prace.cz regionální seznam stále uvádí účetní 35–41 tis. Kč, plný úvazek. https://www.prace.cz/nabidky/domazlice/",
+    "last_checked": "2026-12-16",
+    "verification_note": "Přímý inzerát stále uvádí 35–41 tis. Kč a plný úvazek. https://www.prace.cz/nabidka/3deb7213-5a04-4e29-ac61-e4881c8d08a8/\n2026-12-13: Prace.cz regionální seznam stále uvádí účetní 35–41 tis. Kč, plný úvazek. https://www.prace.cz/nabidky/domazlice/\n2026-12-16: Kopie přímého inzerátu z minulého týdne potvrzuje 35000–41000 Kč a plný úvazek. https://www.prace.cz/nabidka/3deb7213-5a04-4e29-ac61-e4881c8d08a8/",
     "history": [
       {
         "date": "2026-11-25",
@@ -1286,8 +1286,8 @@
     "why": "Výborná lokalita a mzda, ale plný úvazek a nepotvrzená flexibilita.",
     "commute_minutes": 5,
     "commute_note": "Orientační silniční trasa mezi centry 6 km / 5 min podle Dobrá cesta a Nemogram; bez živých dopravních dat, přesná adresa pracoviště neověřena. https://nemogram.cz/dojizdka/horsovsky-tyn",
-    "last_checked": "2026-12-15",
-    "verification_note": "11.12.: Kurzy, evidence ÚP 35136077783, poslední změna 9.12., naposled uvedena 10.12.; mzda od 55 000 Kč, plný úvazek beze změny. https://prace.kurzy.cz/urad-prace/nabidka-prace/hlavni-ucetni-hlavni-ucetni-meclov-82e45ffd7.html\n2026-12-12: PráceAZ a Inwork potvrzují 55 000 Kč, plný úvazek, nástup 1.1.2027, smlouva do 31.12.2028. https://www.praceaz.cz/volne-misto/35136077783\n2026-12-13: PráceAZ a Prace.cz potvrzují 55 tis. Kč, plný úvazek, podmínky beze změny. https://www.praceaz.cz/volne-misto/35136077783\n14.12. regionální evidence a Inwork potvrzují 55000 Kč, 40 h, nástup 1.1.2027; https://www.inwork.cz/prace/plzensky-kraj/domazlice/domazlice/6641311-hlavni-ucetni/\n15.12.2026: dnešní regionální přehled PráceAZ uvádí nabídku; detail ÚP 35136077783 naposledy změněn 9.12., 55 tis. Kč, 40 h, nástup 1.1.2027. https://www.praceaz.cz/volna-mista/domazlice",
+    "last_checked": "2026-12-16",
+    "verification_note": "11.12.: Kurzy, evidence ÚP 35136077783, poslední změna 9.12., naposled uvedena 10.12.; mzda od 55 000 Kč, plný úvazek beze změny. https://prace.kurzy.cz/urad-prace/nabidka-prace/hlavni-ucetni-hlavni-ucetni-meclov-82e45ffd7.html\n2026-12-12: PráceAZ a Inwork potvrzují 55 000 Kč, plný úvazek, nástup 1.1.2027, smlouva do 31.12.2028. https://www.praceaz.cz/volne-misto/35136077783\n2026-12-13: PráceAZ a Prace.cz potvrzují 55 tis. Kč, plný úvazek, podmínky beze změny. https://www.praceaz.cz/volne-misto/35136077783\n14.12. regionální evidence a Inwork potvrzují 55000 Kč, 40 h, nástup 1.1.2027; https://www.inwork.cz/prace/plzensky-kraj/domazlice/domazlice/6641311-hlavni-ucetni/\n15.12.2026: dnešní regionální přehled PráceAZ uvádí nabídku; detail ÚP 35136077783 naposledy změněn 9.12., 55 tis. Kč, 40 h, nástup 1.1.2027. https://www.praceaz.cz/volna-mista/domazlice\n2026-12-16: Avízo zveřejněno 10.12.2026, mzda 55000 Kč a smlouva do 31.12.2028 beze změny. https://www.avizo.cz/prace/hlavni-ucetni-20000303.html",
     "history": [
       {
         "date": "2026-12-10",
