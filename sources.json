@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updated": "2026-11-16",
+  "version": 10,
+  "updated": "2026-12-17",
   "search_rule": {
     "origin": "Horšovský Týn",
     "max_drive_minutes": 30,
@@ -328,6 +328,13 @@
       "priority": 1,
       "active": true,
       "url": "https://www.kariera.alcadrain.cz/"
+    },
+    {
+      "name": "PráceDomažlice.cz – regionální evidence MPSV",
+      "type": "aggregator_mpsv",
+      "priority": 2,
+      "active": true,
+      "url": "https://www.pracedomazlice.cz/"
     }
   ]
 }
