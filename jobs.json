@@ -979,12 +979,12 @@
     "location": "Brno – Staré Brno, Pekařská 403/12 (inzerované pracoviště); výkon práce 100 % remote odkudkoli bez pravidelného dojíždění",
     "category": "Účetnictví",
     "status": "active",
-    "changed": false,
+    "changed": true,
     "fit": 89,
     "published": "2026-11-14",
-    "updated": null,
+    "updated": "2026-12-15",
     "first_seen_date": "2026-11-14",
-    "salary": "56 000–64 000 Kč hrubého měsíčně podle praxe a orientace v ABRA Flexi; podmínky při HPP vs. IČO je nutno upřesnit",
+    "salary": "56 000–61 000 Kč hrubého měsíčně podle praxe a orientace v ABRA Flexi; podmínky při HPP vs. IČO je nutno upřesnit",
     "workload": "Plný úvazek, přesný týdenní počet hodin neuveden (obvykle 40 h; neověřeno)",
     "parttime": false,
     "homeoffice": true,
@@ -992,27 +992,33 @@
     "flexible": "Pružná pracovní doba, individuální rozvržení, možnost napracovat hodiny, vlastní organizace práce; pravidelná online týmová setkání",
     "contract": "Pracovní smlouva nebo spolupráce na IČO dle metadat inzerátu; doba určitá/neurčitá a konkrétní podmínky HPP/IČO neuvedeny",
     "software": "ABRA Flexi velkou výhodou, Excel na pokročilejší úrovni; firemní digitální klientský portál/automatizace, přesné další systémy neuvedeny",
-    "deadline": "Neuvedena",
+    "deadline": "14.1.2027 dle TXO, uzávěrka zaměstnavatele nepotvrzena",
     "start": "Rozšíření týmu pro rok 2027; přesný nástup neuveden",
     "education": "SŠ s maturitou; samostatná seniorní praxe s DPH, KH, SH a orientací v DPPO, závěrkové operace, pokročilejší Excel, klientská komunikace; přesný počet let praxe neuveden",
     "languages": "Čeština výborná, angličtina středně pokročilá (metadata inzerátu)",
     "employer_size": "RES/veřejný rejstřík uvádí 1–5 zaměstnanců, údaj může být starší; oficiální web prezentuje digitální účetní tým, aktuální velikost týmu není doložena",
     "benefits": "5 týdnů volna, flexibilita, školení, podpora vzdělávání, online tým; bonusy/prémie a 13. plat uvedeny v metadatech pracovního portálu, nikoli výslovně v popisu – ověřit pro HPP",
-    "source_url": "https://www.pracezarohem.cz/dl/jd/PZRG-d19fd99d-dc41-45a6-983b-6554216ee78e",
+    "source_url": "https://www.pracezarohem.cz/dl/jd/PZRG-4c865471-33d4-426b-8021-f8d0a1188bde",
     "sources": [
       "https://www.pracezarohem.cz/dl/jd/PZRG-d19fd99d-dc41-45a6-983b-6554216ee78e",
       "https://www.uctarna.ai/kariera",
       "https://www.jobs.cz/prace/hlavni-ucetni/",
       "https://cz.linkedin.com/posts/petra-aujesk%C3%A1-3881b7403_ucetnictvi-nabidkaprace-seniorucetni-activity-7462830015261540352-iC6a",
-      "https://www.mesec.cz/rejstrik-firem/firma-chytra-uctarna-s-r-o-21137609"
+      "https://www.mesec.cz/rejstrik-firem/firma-chytra-uctarna-s-r-o-21137609",
+      "https://www.pracezarohem.cz/dl/jd/PZRG-4c865471-33d4-426b-8021-f8d0a1188bde",
+      "https://jobs.txo.world/cz/jobs/senior-ucetni-100-home-office-chytra-uctarna-sro-brno-3"
     ],
     "commute_minutes": 0,
     "commute_note": "plně remote – pravidelný dojezd se nevyžaduje; přímý inzerát výslovně říká 100 % práce z domova odkudkoli na světě: https://www.pracezarohem.cz/dl/jd/PZRG-d19fd99d-dc41-45a6-983b-6554216ee78e ; oficiální kariéra potvrzuje možnost full remote: https://www.uctarna.ai/kariera",
-    "summary": "Samostatné účetnictví klientů střední velikosti: kontrola faktur, DPH/KH/SH, banka (automatické párování), reporting po střediscích/zakázkách, měsíční závěrky, časové rozlišení a čištění rozvahy. Plný úvazek, 100 % remote, pružná doba, 56–64 tis. Kč hrubého, ABRA Flexi výhodou, pokročilejší Excel. Pracovní smlouva nebo IČO, konkrétní režim ověřit.",
+    "summary": "Samostatné účetnictví klientů střední velikosti: kontrola faktur, DPH/KH/SH, banka (automatické párování), reporting po střediscích/zakázkách, měsíční závěrky, časové rozlišení a čištění rozvahy. Plný úvazek, 100 % remote, pružná doba, 56–61 tis. Kč hrubého, ABRA Flexi výhodou, pokročilejší Excel. Pracovní smlouva nebo IČO, konkrétní režim ověřit.",
     "why": "Velmi vhodné díky skutečnému 100% remote, flexibilní pracovní době, vysoké zveřejněné mzdě a odborné účetní náplni. Nevýhoda: pouze plný úvazek, vysoká míra samostatnosti a požadavky na DPH/DPPO a Excel; ověřit smlouvu a odměňování.",
     "reposted": true,
-    "recruitment_history": "Dnešní inzerce 14.11.2026. HR partnerka Účtárna.ai již v květnu 2026 veřejně hledala senior účetní na plný remote úvazek za 61 000 Kč s velmi podobnou náplní (DPH/KH/SH, reporting, závěrky). Aktuální nabídka uvádí 56 000–64 000 Kč a rozšíření týmu pro rok 2027. Jde o opakovaně inzerovanou roli; není doloženo, že se jedná o totožné neobsazené místo ani proč firma znovu nabírá. Důvod může být růst, ale to je pouze hypotéza. https://cz.linkedin.com/posts/petra-aujesk%C3%A1-3881b7403_ucetnictvi-nabidkaprace-seniorucetni-activity-7462830015261540352-iC6a",
+    "recruitment_history": "Dnešní inzerce 14.11.2026. HR partnerka Účtárna.ai již v květnu 2026 veřejně hledala senior účetní na plný remote úvazek za 61 000 Kč s velmi podobnou náplní (DPH/KH/SH, reporting, závěrky). Aktuální nabídka uvádí 56 000–64 000 Kč a rozšíření týmu pro rok 2027. Jde o opakovaně inzerovanou roli; není doloženo, že se jedná o totožné neobsazené místo ani proč firma znovu nabírá. Důvod může být růst, ale to je pouze hypotéza. https://cz.linkedin.com/posts/petra-aujesk%C3%A1-3881b7403_ucetnictvi-nabidkaprace-seniorucetni-activity-7462830015261540352-iC6a\n15.12.2026 opětovné zveřejnění a změna mzdy dle TXO. https://jobs.txo.world/cz/jobs/senior-ucetni-100-home-office-chytra-uctarna-sro-brno-3",
     "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Ověřeno nové zveřejnění 15.12. a snížení horní hranice mzdy z 64 na 61 tis. Kč. https://www.pracezarohem.cz/dl/jd/PZRG-4c865471-33d4-426b-8021-f8d0a1188bde ; https://jobs.txo.world/cz/jobs/senior-ucetni-100-home-office-chytra-uctarna-sro-brno-3"
+      },
       {
         "date": "2026-11-14",
         "text": "Nově zařazena do monitoringu; zaměstnavatelský inzerát zveřejněný dnes na Práce za rohem / Jobs.cz: 56–64 tis. Kč, plný úvazek, 100 % remote, pružná doba, ABRA Flexi výhodou, HPP nebo IČO. Oficiální kariérní stránka Účtárna.ai potvrzuje otevřenou pozici senior účetní a možnost full remote. Starší nábor stejné role z května 2026 uváděl 61 tis. Kč; jde o opakované zveřejnění role, nikoli prokázaně stejného pracovního místa. https://www.pracezarohem.cz/dl/jd/PZRG-d19fd99d-dc41-45a6-983b-6554216ee78e ; https://www.uctarna.ai/kariera ; https://cz.linkedin.com/posts/petra-aujesk%C3%A1-3881b7403_ucetnictvi-nabidkaprace-seniorucetni-activity-7462830015261540352-iC6a"
@@ -1020,7 +1026,7 @@
     ],
     "last_checked": "2026-12-20",
     "last_reviewed": "2026-11-23",
-    "verification_note": "19.12.: Oficiální kariéra stále uvádí senior účetní a možnost full remote po dohodě. https://www.uctarna.ai/kariera\nOficiální kariéra uvádí senior účetní, full remote po dohodě a flexibilní dobu. https://www.uctarna.ai/kariera\n2026-12-12: Oficiální kariéra uvádí senior účetní a možnost full remote po dohodě. https://www.uctarna.ai/kariera\n2026-12-13: Oficiální kariéra stále nabízí senior účetní a full remote po dohodě. Jobs.cz uvádí 56–64 tis. Kč a konec inzerátu přibližně 14.12.; nejde o potvrzenou uzávěrku zaměstnavatele. https://www.uctarna.ai/kariera\nOficiální kariéra 14.12. uvádí senior účetní a možnost full remote po dohodě. https://www.uctarna.ai/kariera\n16.12. odpoledne: oficiální kariéra (indexace před dvěma dny) uvádí senior účetní, plně vzdálenou práci po dohodě a flexibilitu; https://www.uctarna.ai/kariera\n2026-12-17: Oficiální kariéra dnes uvádí senior účetní a možnost full remote po dohodě. https://www.uctarna.ai/kariera\n18.12. odpoledne: oficiální kariéra stále uvádí senior účetní a možnost full remote po dohodě. https://www.uctarna.ai/kariera\n20.12.2026: Oficiální kariéra stále uvádí senior účetní. https://www.uctarna.ai/kariera",
+    "verification_note": "19.12.: Oficiální kariéra stále uvádí senior účetní a možnost full remote po dohodě. https://www.uctarna.ai/kariera\nOficiální kariéra uvádí senior účetní, full remote po dohodě a flexibilní dobu. https://www.uctarna.ai/kariera\n2026-12-12: Oficiální kariéra uvádí senior účetní a možnost full remote po dohodě. https://www.uctarna.ai/kariera\n2026-12-13: Oficiální kariéra stále nabízí senior účetní a full remote po dohodě. Jobs.cz uvádí 56–64 tis. Kč a konec inzerátu přibližně 14.12.; nejde o potvrzenou uzávěrku zaměstnavatele. https://www.uctarna.ai/kariera\nOficiální kariéra 14.12. uvádí senior účetní a možnost full remote po dohodě. https://www.uctarna.ai/kariera\n16.12. odpoledne: oficiální kariéra (indexace před dvěma dny) uvádí senior účetní, plně vzdálenou práci po dohodě a flexibilitu; https://www.uctarna.ai/kariera\n2026-12-17: Oficiální kariéra dnes uvádí senior účetní a možnost full remote po dohodě. https://www.uctarna.ai/kariera\n18.12. odpoledne: oficiální kariéra stále uvádí senior účetní a možnost full remote po dohodě. https://www.uctarna.ai/kariera\n20.12.2026: Oficiální kariéra stále uvádí senior účetní. https://www.uctarna.ai/kariera\n20.12. odpoledne: nový inzerát 56–61 tis. Kč. https://www.pracezarohem.cz/dl/jd/PZRG-4c865471-33d4-426b-8021-f8d0a1188bde",
     "last_review_note": "23.11.2026: oficiální kariéra Účtárna.ai nadále uvádí senior účetní a možnost plně vzdálené práce po dohodě. Bez doložené změny. https://www.uctarna.ai/kariera"
   },
   {
